@@ -48,6 +48,8 @@ INSTALLED_APPS = [
     "portfolio",
     "quotes",
     "contact",
+    
+    "tailwind",
 ]
 
 MIDDLEWARE = [

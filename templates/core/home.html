@@ -1,36 +1,16 @@
 {% extends 'base.html' %}
 
+{% block title %}
+PRINTQUE | Premium Printing & Packaging
+{% endblock %}
+
 {% block content %}
 
-<section class="bg-primary text-white py-32">
-
-    <div class="max-w-7xl mx-auto px-6 text-center">
-
-        <h1 class="heading-font text-6xl font-bold mb-6">
-            Bringing Your Brand to Life Through Quality Printing
-        </h1>
-
-        <p class="text-xl text-gray-300 max-w-3xl mx-auto">
-            Premium custom packaging, paper bags, boxes,
-            stickers, thank you cards and tags.
-        </p>
-
-        <div class="mt-10 flex justify-center gap-4">
-
-            <a href="#"
-               class="bg-gold text-black px-8 py-4 rounded-lg font-semibold">
-               Get a Quote
-            </a>
-
-            <a href="#"
-               class="border border-gold text-gold px-8 py-4 rounded-lg">
-               View Portfolio
-            </a>
-
-        </div>
-
-    </div>
-
-</section>
+    {% include 'sections/hero.html' %}
+    {% include 'sections/services.html' %}
+    {% include 'sections/why_choose_us.html' %}
+    {% include 'sections/portfolio_preview.html' %}
+    {% include 'sections/testimonials.html' %}
+    {% include 'sections/cta.html' %}
 
 {% endblock %}
